@@ -1,14 +1,69 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --primary-violet: #745EA6;
+    --primary-green:#1DB125;
+    --primary-red: #FE0000;
+    --primary-yellow: #FCAF01;
+    --primary-breeze: #059E99;
+    --primary-orange: #FE6900;
+    --primary-gray: #858585;
+
+    --primary-font: "Roboto";
+    --footer-color: #212121;
+
+    /*Transitions for buttons*/
+
+    --button-transition: filter 0.3s ease, box-shadow 0.3s ease;
+    --button-hover-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --button-hover-brightness: brightness(0.9);
 }
 
-@media (prefers-color-scheme: dark) {
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Regular.ttf') format('woff2');
+  font-weight: 100;
+  font-style: thin;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Regular.ttf') format('woff2');
+  font-weight: 200;
+  font-style: thin;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Regular.ttf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Medium.ttf') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../assets/fonts/Roboto/static/Roboto-Bold.ttf') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* @media (prefers-color-scheme: light) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 html,
 body {
@@ -22,6 +77,9 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  margin-left: 15%;
+  margin-right: 15%;
+  font-family: "Roboto";
 }
 
 * {
@@ -35,8 +93,8 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
   }
-}
+} */

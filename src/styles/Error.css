@@ -1,0 +1,35 @@
+.error-img {
+    display: flex;
+    justify-content: center;
+}
+
+.error-msg {
+    display: flex;
+    justify-content: center;
+    font-size: 38px;
+    text-align: center;
+}
+
+.error-container {
+    display: flex;
+    justify-content: center ;
+}
+.error-btn {
+    text-decoration: none;
+    outline: none;
+    touch-action: manipulation;
+    justify-content: center;
+    padding: 10px 50px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: var(--primary-green);
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    transition: var(--button-transition);
+}
+
+.error-btn:hover {
+    filter: var(--button-hover-brightness);
+    box-shadow: var(--button-hover-shadow);
+}

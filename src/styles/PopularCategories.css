@@ -1,0 +1,91 @@
+.popular-categories-title {
+    margin-top: 2vw;
+    font-family: 'Roboto';
+    font-size: 2vw;
+    span {
+        color: var(--primary-yellow);
+    }
+}
+.popular-categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    color: #fff;
+    margin-top: 1vw;
+}
+
+.popular-categories div img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.popular-categories-games-text {
+    height: 8vw;
+    margin-top: 10px;
+    h3 {
+        text-transform: uppercase;
+        font-size: 1.2vw;
+        margin:0;
+    }
+    p {
+        font-size: 1vw;
+        margin: 5px 0 0 0;
+    }
+    padding: 18px 20px;
+    background-color: var(--primary-violet);
+    border-radius: 12.51px;
+    transition: var(--button-transition);
+}
+
+.popular-categories-games-text:hover {
+    box-shadow: var(--button-hover-shadow);
+    filter: var(--button-hover-brightness);
+}
+
+.popular-categories-trends-text {
+    height: 8vw;
+    margin-top: 10px;
+    h3 {
+        text-transform: uppercase;
+        font-size: 1.2vw;
+        margin:0;
+    }
+    p {
+        font-size: 1vw;
+        margin: 5px 0;
+    }
+    padding: 18px 20px;
+    background-color: var(--primary-green);
+    border-radius: 12.51px;
+    transition: var(--button-transition);
+}
+
+.popular-categories-trends-text:hover {
+    box-shadow: var(--button-hover-shadow);
+    filter: var(--button-hover-brightness);
+}
+
+.popular-categories-merch-text {
+    height: 8vw;
+    margin-top: 10px;
+    h3 {
+        text-transform: uppercase;
+        font-size: 1.2vw;
+        margin:0;
+    }
+    p {
+        font-size: 1vw;
+        margin: 5px 0;
+    }
+    padding: 18px 20px;
+    background-color: var(--primary-red);
+    border-radius: 12.51px;
+    transition: var(--button-transition);
+}
+
+.popular-categories-merch-text:hover {
+    box-shadow: var(--button-hover-shadow);
+    filter: var(--button-hover-brightness);
+}

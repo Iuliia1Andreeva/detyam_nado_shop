@@ -1,0 +1,136 @@
+header {
+    font-family: "Roboto";
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.icon {
+    img {
+        width: 17vw;
+    }
+    cursor: pointer;
+}
+
+.main-header {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr ;
+     align-items: center;
+     gap: 7px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: baseline;
+    font-size: 12px;
+    margin-top: 25px;
+    text-align: center;
+    .likes, .profile, .cart {
+        img {
+            cursor: pointer;
+        }
+    }
+}
+
+.categories-header {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    color: #fff;
+    font-size: 1.15vw;
+}
+
+.category-game {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 5px 10px 1px 10px;
+    background-color: var(--primary-violet);
+    border-radius: 10px;
+    .game-title {
+        text-align: center;
+        margin: auto;
+    }
+    .game-icon {
+        margin: auto;
+        img {
+            width: calc(3.88vw);
+            height: calc(3.06vw);
+        }
+    }
+
+
+}
+
+.category-trends {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 5px 10px 1px 10px;
+    background-color: var(--primary-green);
+    border-radius: 10px;
+    .trends-title {
+        text-align: center;
+        margin: auto;
+    }
+    .trends-icon {
+        margin: auto;
+        img {
+            width: calc(3.88vw);
+            height: calc(3.06vw);
+        }
+    }
+}
+
+.category-merch {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 5px 10px 1px 10px;
+    background-color: var(--primary-red);
+    border-radius: 10px;
+
+    .merch-title {
+        text-align: center;
+        margin: auto;
+    }
+    .merch-icon {
+        margin: auto;
+        img {
+            width: calc(3.88vw);
+            height: calc(3.06vw);
+        }
+        
+    }
+}
+
+.category-discount {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 5px 10px 1px 10px;
+    background-color: var(--primary-yellow);
+    border-radius: 10px;
+    .discount-title {
+        text-align: center;
+        margin: auto;
+    }
+    .discount-icon {
+        margin: auto;
+        img {
+            width: calc(3.88vw);
+            height: calc(3.06vw);
+        }
+    }
+}
+
+/* Effects on hover */
+.category-game, .category-discount, .category-merch, .category-trends {
+    cursor: pointer;
+    transition: var(--button-transition);
+    img {
+        transition: var(--button-transition);
+    }
+}
+
+.category-game:hover, .category-discount:hover, .category-merch:hover, .category-trends:hover {
+    filter: var(--button-hover-brightness);
+    box-shadow: var(--button-hover-shadow);
+}
